@@ -1,0 +1,31 @@
+.sidebar{
+  background-color: white;
+  position:fixed;
+  top:72px;
+  bottom:0;
+  left:0;
+  width: 70px;
+  border:solid;
+  border-top-color: white;
+  border-left-color: white;
+  border-bottom-color: white;
+  border-right-color: lightgray;
+  z-index: 2;
+  padding-top: 5px;
+ 
+}
+.sidebar-lnk{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  flex-direction:column;
+  
+}
+.sidebar-lnk:hover{
+  background-color: rgb(225, 225, 225);
+}
+
+.sidebar-lnk img{
+  height: 25px;
+}
